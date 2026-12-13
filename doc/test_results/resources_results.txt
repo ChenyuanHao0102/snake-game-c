@@ -1,0 +1,47 @@
+PASS map_allocation_failure_cleans_everything
+PASS map_allocation_failure_cleans_everything
+PASS obstacle_alloc_failure_safe
+PASS obstacle_cleanup
+PASS BFS_each_allocation_failure
+PASS BFS_cleanup
+PASS BFS_each_allocation_failure
+PASS BFS_cleanup
+PASS BFS_each_allocation_failure
+PASS BFS_cleanup
+PASS snapshot_allocation_failure
+PASS snapshot_cleanup
+PASS snapshot_allocation_failure
+PASS snapshot_cleanup
+PASS growth_allocation_failure_safe
+PASS growth_cleanup
+PASS undo_failure_state_and_stack_unchanged
+PASS undo_cleanup
+PASS record_allocation_failure_safe
+Replay verified: score 0/0, length 3/3, steps 2/2, status 4/4.
+PASS replay_baseline
+Replay cannot load map: maps/training.snake: out of memory
+PASS replay_each_allocation_failure
+PASS replay_cleanup
+Replay cannot load map: maps/training.snake: out of memory
+PASS replay_each_allocation_failure
+PASS replay_cleanup
+Replay missing, invalid, unsupported (version 2 required), or out of memory.
+PASS replay_each_allocation_failure
+PASS replay_cleanup
+PASS mixed_path_baseline_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS mixed_path_failure_cleanup
+PASS 100_restarts_tracked_no_live_allocations_or_files
+Invalid score file; ignoring old records.
+Could not update score table.
+PASS score_write_denied_does_not_change_game
+RESOURCE RESULT passed=40 failed=0 baseline_allocations=11

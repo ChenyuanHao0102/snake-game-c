@@ -1,0 +1,90 @@
+PASS map_original
+PASS core_forward_1
+PASS core_forward_2_eat
+PASS core_reverse_ignored
+PASS core_wall_collision
+PASS core_right_until_collision
+PASS core_11_steps_win
+PASS tail_vacated_allowed
+PASS non_tail_collision
+PASS paused_core_unchanged
+PASS out_of_bounds_collision
+PASS full_board_win
+PASS reject_extra_header_field
+PASS reject_extra_config_field
+PASS reject_extra_direction_field
+PASS reject_extra_food_field
+PASS reject_invalid_rle
+PASS reject_duplicate_body
+PASS reject_discontinuous_body
+PASS reject_food_on_wall
+PASS reject_food_on_body
+PASS reject_missing_map
+PASS reject_truncated_map
+PASS accept_valid_long_body_row
+PASS undo_move_helper
+PASS undo_growth_helper
+PASS undo_repeated_helper
+PASS undo_empty_helper
+PASS random_legal_reproducible
+PASS random_no_space_terminates
+PASS acceleration_20_ms
+PASS acceleration_floor_100
+PASS special_food_score_growth
+PASS special_food_expires
+PASS obstacles_fixed_legal
+PASS obstacle_clear_path
+PASS obstacle_collision
+PASS bfs_available_shortest
+PASS bfs_blocks_entire_current_body
+PASS replay_reject_out_of_order
+PASS replay_reject_duplicate_step
+PASS replay_reject_invalid_direction
+ORIGINAL quit: score=0 length=3 steps=1 status=quit
+Replay verified: score 0/0, length 3/3, steps 1/1, status 4/4.
+PASS replay_quit_one_step_matches
+PASS scores_first_create
+PASS scores_top5_sorted
+PASS scores_low_score_excluded
+Invalid score file; ignoring old records.
+PASS scores_bad_file_safe
+PASS special_mode_original_map_usable
+PASS undo_random_restores_state
+PASS undo_random_redo_reproducible
+Replay verified: score 10/10, length 4/4, steps 5/5, status 3/3.
+PASS replay_roundtrip_mode_0
+Replay verified: score 40/40, length 6/6, steps 12/12, status 2/2.
+PASS replay_roundtrip_mode_1
+Replay verified: score 10/10, length 4/4, steps 4/4, status 3/3.
+PASS replay_roundtrip_mode_2
+Replay verified: score 0/0, length 3/3, steps 0/0, status 4/4.
+PASS replay_roundtrip_mode_3
+Replay verified: score 0/0, length 3/3, steps 1/1, status 4/4.
+PASS replay_after_undo_branch
+Replay map or initial parameters do not match.
+Replay MISMATCH: score 0/0, length 3/3, steps 0/1, status 0/4.
+PASS replay_reject_map_mismatch
+PASS replay_reject_empty_file
+PASS replay_reject_missing_file
+PASS reopen_free_100_runs
+PASS reject_unknown_version
+PASS reject_width_low
+PASS reject_width_high
+PASS reject_height_low
+PASS reject_goal_zero
+PASS reject_interval_low
+PASS reject_interval_high
+PASS reject_integer_overflow
+PASS reject_direction_vs_neck
+PASS reject_body_on_wall
+PASS reject_coordinate_count
+PASS reject_RLE_spaces
+PASS reject_RLE_unknown
+PASS reject_RLE_short
+PASS reject_RLE_long
+PASS reject_RLE_overflow
+PASS bfs_detours_around_obstacle
+PASS bfs_reports_unreachable
+PASS random_new_games_same_seed
+PASS special_spawn_cell_legal
+RESULT passed=79 failed=0
